@@ -32,6 +32,8 @@ body {
 .logo {
     font-size: 24px;
     font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
 }
 
 nav {
@@ -136,6 +138,7 @@ nav a:hover {
 }
 
 .services h2,
+.projects h2,
 .about h2,
 .contact h2 {
     font-size: 40px;
@@ -149,7 +152,6 @@ nav a:hover {
 }
 
 .service-card {
-    flex: 1;
     padding: 35px;
     background-color: #111b24;
     border: 1px solid #1d2933;
@@ -426,4 +428,113 @@ footer p {
         margin-left: auto;
     }
 
+}
+/* =========================
+   PROYECTOS
+========================= */
+
+.projects {
+    padding: 100px 8%;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    padding: 35px;
+    background-color: #111b24;
+    border: 1px solid #1d2933;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    border-color: #00ff88;
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #aab5bf;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags li {
+    font-size: 12px;
+    padding: 5px 10px;
+    border: 1px solid #00ff88;
+    border-radius: 20px;
+    color: #00ff88;
+}
+
+.projects-more {
+    margin-top: 35px;
+}
+
+.projects-more a {
+    color: #00ff88;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.projects-more a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 1100px) {
+
+    .services-container,
+    .methodology-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .services-container,
+    .methodology-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services h2,
+    .projects h2,
+    .about h2,
+    .contact h2,
+    .methodology h2,
+    .certifications h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 18px;
+        white-space: nowrap;
+    }
 }
